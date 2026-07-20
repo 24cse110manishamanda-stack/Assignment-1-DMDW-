@@ -1,0 +1,10 @@
+f1 = open("file 1.txt", "w")
+f1.write("Hello, Manisha \n")
+f1.write("python file")
+f1.close()
+
+f1 = open("file 1.txt", "r")
+f2 = open("file 3.txt", "w")
+data = f1.read()
+f2.write(data)
+print("content copied successfully")
